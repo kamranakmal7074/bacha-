@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Sorry Baccha ❤️</title>
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+    }
+
+    body{
+      background:linear-gradient(135deg,#ff4b91,#ff8fb1);
+      overflow:hidden;
+      font-family:Arial,sans-serif;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      min-height:100vh;
+      padding:20px;
+      position:relative;
+    }
+
+    .card{
+      background:rgba(255,255,255,0.95);
+      width:90%;
+      max-width:1000px;
+      padding:40px;
+      border-radius:25px;
+      text-align:center;
+      box-shadow:0 0 35px rgba(0,0,0,0.3);
+      position:relative;
+      z-index:10;
+      animation:fade 2s ease;
+      overflow-y:auto;
+      max-height:90vh;
+    }
+
+    h1{
+      color:#ff0055;
+      font-size:50px;
+      margin-bottom:20px;
+      animation:glow 2s infinite alternate;
+    }
+
+    p{
+      color:#333;
+      font-size:21px;
+      line-height:2;
+      margin-bottom:25px;
+    }
+
+    .heart{
+      position:absolute;
+      color:white;
+      font-size:25px;
+      top:-10%;
+      animation:fall linear infinite;
+      opacity:0.8;
+    }
+
+    .main-heart{
+      font-size:70px;
+      margin-bottom:15px;
+      animation:beat 1s infinite;
+    }
+
+    button{
+      padding:15px 35px;
+      border:none;
+      border-radius:50px;
+      background:#ff0055;
+      color:white;
+      font-size:20px;
+      cursor:pointer;
+      transition:0.3s;
+    }
+
+    button:hover{
+      transform:scale(1.1);
+      background:#e0004d;
+    }
+
+    .hidden-message{
+      display:none;
+      margin-top:25px;
+      font-size:28px;
+      color:#ff0055;
+      animation:fade 1s ease;
+    }
+
+    @keyframes beat{
+      0%{transform:scale(1);}
+      50%{transform:scale(1.2);}
+      100%{transform:scale(1);}
+    }
+
+    @keyframes fall{
+      0%{
+        transform:translateY(-10vh) rotate(0deg);
+      }
+
+      100%{
+        transform:translateY(120vh) rotate(360deg);
+      }
+    }
+
+    @keyframes fade{
+      from{
+        opacity:0;
+        transform:translateY(30px);
+      }
+
+      to{
+        opacity:1;
+        transform:translateY(0);
+      }
+    }
+
+    @keyframes glow{
+      from{
+        text-shadow:0 0 10px #ff4b91;
+      }
+
+      to{
+        text-shadow:0 0 25px #ff0055;
+      }
+    }
+
+    @media(max-width:768px){
+
+      h1{
+        font-size:34px;
+      }
+
+      p{
+        font-size:17px;
+      }
+
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <script>
+
+    for(let i=0;i<50;i++){
+
+      let heart=document.createElement("div");
+
+      heart.classList.add("heart");
+
+      heart.innerHTML="❤️";
+
+      heart.style.left=Math.random()*100+"vw";
+
+      heart.style.animationDuration=(3+Math.random()*5)+"s";
+
+      heart.style.fontSize=(15+Math.random()*25)+"px";
+
+      document.body.appendChild(heart);
+
+    }
+
+  </script>
+
+  <div class="card">
+
+    <div class="main-heart">❤️</div>
+
+    <h1>Sorry Baccha ❤️</h1>
+
+    <p>
+      Baccha… aaj main dil se tumse maafi maangna chahta hoon.
+      Mujhse jo bhi galtiyan hui, jin baaton se tum hurt hui,
+      jin moments mein tumhari aankhon mein sadness aayi,
+      un sab cheezon ka mujhe sach mein bohot regret hai.
+    </p>
+
+    <p>
+      Main jaanta hoon ke sirf “sorry” bol dene se sab theek nahi hota,
+      lekin meri feelings sach hain.
+      Main kabhi bhi jaan bujhkar tumhe hurt nahi karna chahta tha.
+      Tum meri life ka sabse pyara aur important hissa ho.
+    </p>
+
+    <p>
+      Jab tum upset hoti ho na baccha,
+      toh sach mein meri duniya adhuri lagti hai.
+      Tumhari smile meri happiness hai,
+      tumhari awaaz mera sukoon hai,
+      aur tumhara saath meri zindagi ki sabse khoobsurat cheez hai.
+    </p>
+
+    <p>
+      Mujhe maaf kar do un harsh words ke liye,
+      un misunderstandings ke liye,
+      aur un moments ke liye jab main tumhe samajh nahi paaya.
+      Main maanta hoon ke mujhse mistakes hui hain,
+      lekin meri mohabbat kabhi fake nahi thi.
+    </p>
+
+    <p>
+      Main promise karta hoon baccha,
+      dubara kabhi aisi galti nahi karunga.
+      Main aur zyada tumhe samajhne ki koshish karunga,
+      tumhari feelings ki respect karunga,
+      aur tumhe hamesha special feel karwaunga.
+    </p>
+
+    <p>
+      Tum meri aadat nahi ho,
+      tum meri zarurat ho.
+      Tumhare bina sab kuch empty lagta hai.
+      Har din bas yehi dua karta hoon
+      ke tum hamesha khush raho,
+      smile karo,
+      aur meri life mein hamesha raho ❤️
+    </p>
+
+    <p>
+      Chahe hamare darmiyan kitni bhi fights aa jayein,
+      kitni bhi misunderstandings ho jayein,
+      mera dil hamesha tumhara hi rahega.
+      Main har baar tumhe hi choose karunga.
+    </p>
+
+    <p>
+      Baccha…
+      tum sirf meri girlfriend nahi ho,
+      tum meri peace ho,
+      meri happiness ho,
+      meri strongest feeling ho.
+      Tumhare saath future imagine karta hoon.
+      Tumhare saath old hona chahta hoon.
+    </p>
+
+    <p>
+      Main jaanta hoon ke trust aur love ko maintain karna easy nahi hota,
+      lekin main poori koshish karunga
+      ke tumhe kabhi bhi akela ya unloved feel na ho.
+    </p>
+
+    <p>
+      Mujhe tumhari har choti baat yaad rehti hai.
+      Tumhari hasi,
+      tumhara gussa,
+      tumhara cute attitude,
+      aur tumhara “baccha” bolna —
+      sab meri life ko beautiful bana dete hain ❤️
+    </p>
+
+    <p>
+      Agar possible ho,
+      toh ek baar dil se mujhe maaf kar do.
+      Main phir se tumhari smile ka reason banna chahta hoon.
+      Main phir se wohi pyara connection feel karna chahta hoon.
+    </p>
+
+    <p>
+      I love you so much baccha ❤️
+      Aur ye love har din aur zyada strong hota ja raha hai.
+      Main hamesha tumhara rahunga.
+      Forever.
+    </p>
+
+    <button onclick="showMessage()">
+      Click Here Baccha ❤️
+    </button>
+
+    <div class="hidden-message" id="msg">
+      Tum Meri Duniya Ho ❤️✨
+    </div>
+
+    <audio autoplay loop>
+      <source src="https://www.bensound.com/bensound-music/bensound-love.mp3" type="audio/mp3">
+    </audio>
+
+  </div>
+
+  <script>
+
+    function showMessage(){
+
+      document.getElementById("msg").style.display="block";
+
+    }
+
+  </script>
+
+</body>
+</html>
